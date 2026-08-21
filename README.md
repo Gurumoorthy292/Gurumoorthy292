@@ -1,9 +1,12 @@
-<img src="https://i.ibb.co/4nHN1SRn/file-00000000862061f7b91d275b51aa3c7e.png" alt="Tech Banner" width="100%" />
-
 <h1 align="center">Hi 👋, I'm V Gurumoorthy</h1>
 <h3 align="center">Electronics and Communication Engineering Student | Web Developer | Tech Enthusiast</h3>
 
 ---
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=435&lines=Aspiring+Engineer;Frontend+Web+Developer;Arduino+Mini+Car+Builder;Tech+Explorer+%26+Learner" />
+</p>
+
 
 ### 🔧 About Me
 
