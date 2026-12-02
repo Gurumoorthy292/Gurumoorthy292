@@ -1,88 +1,197 @@
-<h1 align="center">Hi 👋, I'm V Gurumoorthy</h1>
-<h3 align="center">Electronics and Communication Engineering Student | Web Developer | Tech Enthusiast</h3>
+ <div align="center">
+
+# V GURUMOORTHY
+
+### Java Full Stack Developer | Backend Engineering
+
+Building scalable applications, developing microservices, and solving real-world problems through technology.
+
+[Portfolio](https://gurumoorthy292.github.io/Gurumoorthy-Portfolio/) • [LinkedIn](https://www.linkedin.com/in/gurumoorthyv/) • [GitHub](https://github.com/Gurumoorthy292) • [Email](mailto:gurumoorthy5306@gmail.com)
+
+</div>
 
 ---
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=435&lines=Aspiring+Engineer;Frontend+Web+Developer;Arduino+Mini+Car+Builder;Tech+Explorer+%26+Learner" />
-</p>
+## 👨‍💻 About Me
 
+I'm an Electronics and Communication Engineering student passionate about Java Full Stack Development and Backend Engineering.
 
-### 🔧 About Me
-
-- 🎓 ECE student at *Karpagam College of Engineering*
-- 🚗 Building an *Arduino Mini Car* – Team *Tech Titans*
-- 💻 Created a *Student Portfolio Website* (HTML + CSS)
-- 🏆 Completed courses in *HTML & CSS, *E-Sim, **HTML Basics*
-- 🌱 Currently learning: JavaScript, C, C++,Python,Java
-- 🌍 Languages: Tamil, Telugu, English, Kannada, Hindi
-- 🧠 Passionate about electronics, code, and solving real-world problems!
+- 🎓 B.E. Electronics and Communication Engineering at Karpagam College of Engineering.
+- 💻 Focused on Java, Spring Boot, Microservices and React.js.
+- 🚀 Experience developing REST APIs and microservices-based applications.
+- 🧠 Solved 200+ Data Structures and Algorithms problems on LeetCode.
+- 🏆 LeetCode Contest Rating: 1473.
+- 🔬 Interested in Deep Learning and Computer Vision.
+- 🎯 Aspiring Software Developer focused on building practical and scalable solutions.
 
 ---
 
-### 🏅 Skills & Tools
+## 🛠️ Technical Skills
 
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-</p>
+**Programming Languages**
 
----
+`Java` `C++` `Python` `JavaScript`
 
-### 💼 Projects
+**Frontend Development**
 
-- 🚗 *Arduino Mini Car* – Built using Arduino & sensors with a 4-member team
-- 🌐 *Student Portfolio Website* – Personal project built with HTML & CSS
-- 🍪 *Snacks Delight Website* – Designed a multi-page snack shop website
+`HTML5` `CSS3` `JavaScript` `React.js`
 
----
+**Backend Development**
 
-### 📊 GitHub Stats
+`Java` `Spring Boot` `Spring Cloud` `Microservices` `REST APIs`
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Gurumoorthy292&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gurumoorthy292&theme=tokyonight" />
-</p>
+**Databases**
 
+`Oracle Database` `MongoDB`
+
+**AI & Machine Learning**
+
+`Python` `PyTorch` `Deep Learning` `Computer Vision`
+
+**Developer Tools**
+
+`Git` `GitHub` `Postman` `Docker`
 
 ---
 
-### 📫 Let's Connect
+## 🚀 Featured Projects
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/gurumoorthy-v-379765363/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:gurumoorthy5306@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/Gurumoorthy292">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+### 🌾 FarmXP – Gamified Platform for Sustainable Farming Practices
+
+**SIH 2025 Project**
+
+A gamified agricultural platform designed to encourage sustainable farming practices through digital learning, progress tracking, and AI-powered agricultural assistance.
+
+**Key Contributions**
+
+- Architected a microservices-based backend using 9 Spring Boot services.
+- Developed backend services using Java 21 and Spring Cloud.
+- Implemented service discovery using Eureka and centralized routing through API Gateway.
+- Developed a React 19 frontend with 40+ screens across 15 modules.
+- Integrated Google Gemini AI for conversational agricultural assistance.
+- Implemented weighted sustainability scoring, progress tracking and leaderboards.
+- Used Oracle Database for core application data and MongoDB for notifications.
+
+**Technology Stack**
+
+`Java 21` `Spring Boot` `Spring Cloud` `React 19` `Oracle` `MongoDB` `Google Gemini AI`
 
 ---
 
-## 👀 Profile Views
+### 🤖 CIFAKE – Deep Learning-Based Detection of Real and AI-Generated Images
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Gurumoorthy292&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
+**Deep Learning Research Project**
 
-_ _ _
+An experimental investigation comparing deep learning architectures for distinguishing authentic images from AI-generated synthetic images.
 
-### 🏆 GitHub Profile Trophy
+**Research Highlights**
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Gurumoorthy292&theme=dracula&margin-w=15" />
-</p>
+- Worked with a balanced dataset containing 120,000 images.
+- Compared ResNet-18, Vision Transformer Tiny and Swin Transformer Tiny.
+- Evaluated model performance under identical training conditions.
+- Conducted Gaussian noise robustness experiments.
+- Investigated cross-generator distribution shift.
+- Explored multi-generator training and JPEG augmentation as mitigation strategies.
 
-✨ Add my profile README
+**Model Benchmark Results**
+
+| Architecture | Test Accuracy | F1-Score |
+|---|---:|---:|
+| ResNet-18 | 95.64% | 95.52% |
+| ViT-Tiny | 96.76% | 96.68% |
+| Swin-Tiny | 97.21% | 97.23% |
+
+**Key Research Finding**
+
+The Swin-Tiny model achieved 97.21% in-domain test accuracy. Under cross-generator distribution shift, balanced accuracy dropped to 49.93%. The investigated multi-generator and JPEG augmentation mitigation improved held-out balanced accuracy to 60.13%.
+
+**Technology Stack**
+
+`Python` `PyTorch` `ResNet-18` `Vision Transformer` `Swin Transformer` `Computer Vision`
+
+---
+
+## 💼 Internship Experience
+
+### Full Stack Java Integrated with AI
+
+**On-Campus Internship | Completed: 18 July 2026**
+
+- Developed Java full-stack applications integrated with AI capabilities.
+- Built responsive web interfaces.
+- Connected backend services with relational databases.
+- Worked with RESTful services and API integration.
+- Applied prompt engineering techniques.
+
+---
+
+## 🎓 Education
+
+**Bachelor of Engineering – Electronics and Communication Engineering**
+
+Karpagam College of Engineering, Coimbatore
+
+- CGPA: 8.4 / 10
+- Duration: 2024 – 2028
+- Expected Graduation: April 2028
+
+**Relevant Coursework**
+
+`Data Structures` `Algorithms` `Database Management Systems` `Object-Oriented Programming`
+
+---
+
+## 🏆 Achievements
+
+### LeetCode – Problem Solving
+
+- 200+ problems solved.
+- Contest Rating: 1473.
+- Practicing Data Structures and Algorithms to improve problem-solving skills.
+
+---
+
+## 📜 Certifications
+
+**Google AI Essentials**
+
+- Foundational artificial intelligence concepts, AI tools and responsible AI practices.
+
+**Google Prompting Essentials**
+
+- Prompt design, data analysis and advanced prompting techniques.
+
+---
+
+## 📊 Coding & Development
+
+- Java – Primary programming language.
+- Spring Boot – Backend application development.
+- React.js – Frontend application development.
+- Data Structures & Algorithms – 200+ LeetCode problems solved.
+- Deep Learning – Comparative model evaluation and computer vision research.
+
+---
+
+## 🤝 Connect With Me
+
+I'm interested in Software Developer opportunities, internships and collaborative engineering projects.
+
+- **Email:** [gurumoorthy5306@gmail.com](mailto:gurumoorthy5306@gmail.com)
+- **Phone:** +91 8610682358
+- **LinkedIn:** [V Gurumoorthy](https://www.linkedin.com/in/gurumoorthyv/)
+- **GitHub:** [Gurumoorthy292](https://github.com/Gurumoorthy292)
+- **Portfolio:** [Visit My Portfolio](https://gurumoorthy292.github.io/Gurumoorthy-Portfolio/)
+- **Location:** Krishnagiri, Tamil Nadu, India
+
+---
+
+<div align="center">
+
+### Code. Learn. Build. Repeat.
+
+*Always learning. Always building. Always improving.*
+
+**Thanks for visiting my GitHub profile!**
+
+</div>
